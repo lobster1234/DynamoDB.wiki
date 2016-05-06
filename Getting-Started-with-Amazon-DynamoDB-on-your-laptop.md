@@ -12,7 +12,7 @@ This is a quick and dirty primer on how to get set up with DynamoDB on your (Mac
 
 * ```java -jar java -Djava.library.path=./DynamoDBLocal -jar DynamoDBLocal.jar -dbPath /tmp```
 
-* **PLEASE set no proxy for localhost or you'll waste an hour like I did with a cryptic error from AWS CLI. To do this, ```export no_proxy=localhost```**
+* **If you're behind a proxy, PLEASE set no proxy for localhost or you'll waste an hour like I did with a cryptic error from AWS CLI. To do this, ```export no_proxy=localhost```**
 
 * Now fire up your AWS CLI. Type this on the command prompt and you'll know if you have it installed. Download it from here if needed - http://docs.aws.amazon.com/cli/latest/userguide/installing.html
 ```
